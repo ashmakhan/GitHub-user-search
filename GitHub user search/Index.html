@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>GitHub User Search </title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="card">
+    <h1>GitHub User Search </h1>
+    <p class="small">Enter a GitHub username (e.g. <code>torvalds</code>, <code>octocat</code>)</p>
+
+    <form id="searchForm" aria-label="Search GitHub user">
+      <input id="username" type="text" placeholder="GitHub username" required />
+      <button>Search</button>
+    </form>
+
+    <div id="status" aria-live="polite"></div>
+    <div id="resultArea"></div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
